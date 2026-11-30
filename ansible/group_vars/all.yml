@@ -1,0 +1,6 @@
+---
+app_image: "ghcr.io/rin-rgb/devops-ci-app"
+app_tag: "fdc2690a434bfd9225228431d3c93b9f81c132dc"
+app_container_name: "devops-ci-app"
+app_host_port: 5000
+app_internal_port: 5000
